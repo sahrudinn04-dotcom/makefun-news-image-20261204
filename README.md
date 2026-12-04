@@ -20,25 +20,29 @@ photo-rich page under the cap.
 
 ## Stories
 
-The five panels are filled only once each story's first-published date
-has been checked on the live article page itself — the date shown on the
+The five panels were filled only once each story's first-published date
+had been checked on the live article page itself — the date shown on the
 page, not the date in the URL, and a follow-up about an earlier event does
-not count. The build began at about 02:30 UTC on 4 December, when the day
-had barely started, so most of the day's news does not exist yet: the
-panels below were verified in the morning where possible and the rest are
-filled in the evening, once 4 December's own news exists.
+not count. All five were verified in the evening of 4 December 2026, once
+the day's news existed.
 
 Source URLs for the verified stories:
 
-- Grid — Sara Duterte takes the stand (The Philippine Star, via balita.org): https://balita.org/n/live-sara-duterte-impeachment-trial-dec-4/113577 — page shows "Published: 2026-12-04T00:45:02+00:00". The Senate impeachment court resumes on Friday 4 December with Duterte expected to take the witness stand at 10 a.m. Manila time; the evening builder must confirm she actually testified and adjust the panel if she did not.
+- Lead — US sheds 6,000 jobs in November (U.S. Bureau of Labor Statistics): https://www.bls.gov/news.release/empsit.nr0.htm — page shows "8:30 a.m. (ET) Friday, December 4, 2026". Payrolls fell 6,000 in November against an expected gain of about 86,000; unemployment 4.0%.
+- Grid — India surprises with 50-point rate hike to 6% (The Hindu BusinessLine live blog): https://www.thehindubusinessline.com/money-and-banking/rbi-monetary-policy-committee-mpc-meeting-december-4-2026-live-updates/article71772767.ece — page entries stamped "December 4, 2026". Corroborated by the Reserve Bank of India's own press release: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117 — the MPC met 2–4 December and raised the repo rate by 50 bps to 6.00%.
+- Grid — Duterte takes the stand (The Philippine Star, via balita.org): https://balita.org/n/live-sara-duterte-impeachment-trial-dec-4/113577 — page shows "Published: 2026-12-04T00:45:02+00:00". She did take the stand: sworn in at 10:16 a.m. Manila time on 4 December and testified on the unexplained-wealth charge (confirmed by the Philippine News Agency and Reuters the same day).
+- Grid — Mercosur leaders gather as Milei takes the chair (Reuters, via WNCY): https://wncy.com/2026/12/04/south-americas-mercosur-leaders-gather-amid-milei-lula-tensions-trade-disputes/ — page shows "Published: 2026-12-04T10:04:24+00:00", dateline "MONTEVIDEO/BRASILIA, Dec 4 (Reuters)".
+- Grid — Wong lands in Ipoh (Media Selangor): https://mediaselangor.com/en/2026/12/410960 — page shows "Published: 2026-12-04T09:47:59.000Z". Wong arrived at Sultan Azlan Shah Airport at 4.58 p.m. on 4 December for the 13th Malaysia–Singapore Leaders' Retreat.
+
+Also checked on 4 December but not pictured (only five panels fit): King Philippe of Belgium began his two-day visit to Lebanon on 4 December, with Speaker Nabih Berri skipping the Baabda reception that afternoon.
 
 | Panel | Story | Source | First published |
 | --- | --- | --- | --- |
-| Lead | Story 1 — to be verified | To be verified | — |
+| Lead | US sheds 6,000 jobs in November as jobless rate falls to 4.0% | U.S. Bureau of Labor Statistics | 4 December 2026 |
+| Grid | India surprises with 50-point rate hike to 6% | The Hindu BusinessLine | 4 December 2026 |
 | Grid | Duterte takes the stand at impeachment trial | The Philippine Star | 4 December 2026 |
-| Grid | Story 3 — to be verified | To be verified | — |
-| Grid | Story 4 — to be verified | To be verified | — |
-| Grid | Story 5 — to be verified | To be verified | — |
+| Grid | Mercosur leaders gather as Milei takes the chair | Reuters | 4 December 2026 |
+| Grid | Wong lands in Ipoh for leaders' retreat with Anwar | Media Selangor | 4 December 2026 |
 
 Stories checked and rejected as not 4 December 2026: Russian drone
 strikes damaging the German embassy in Kyiv (Wednesday 2 Dec); Putin
@@ -55,11 +59,7 @@ beating Manchester United 2–1 (3 Dec); Brent crude settling $2 lower
 (Thursday 3 Dec); the Sacramento Kings firing Doug Christie (Thursday
 3 Dec); Lewis Hamilton on Ferrari team orders (Thursday 3 Dec).
 
-Promising for the evening of 4 December: the Reserve Bank of India rate
-decision (announced 10:00 IST, outcome not yet known in the morning);
-the US November jobs report (released 13:30 UTC); the Mercosur summit in
-Montevideo; King Philippe's visit to Lebanon; Singapore PM Lawrence Wong's
-visit to Ipoh (4–5 Dec); the EU Justice and Home Affairs Council.
+The image was rendered and committed on the evening of 4 December 2026.
 
 ## Links
 
